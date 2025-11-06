@@ -1,0 +1,131 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    transition: 0.3s;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+}
+:root{
+    --bgBody: url("https://static9.depositphotos.com/1004199/1159/i/450/depositphotos_11596161-stock-photo-siberian-cat-on-a-white.jpg");
+    --text: black;
+    --bgHeader: #cdbbbb;
+    --bgBtn: rebeccapurple;
+    --textBtn: goldenrod;
+    --bgFooter: beige;
+    --textFooter: navy;
+    --bgCards: rgb(26, 100, 90);
+}
+body{
+    background-image: var(--bgBody);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position-y: center;
+    background-position-x: center;
+    color: var(--text);
+}
+.cards{
+    background-color: var(--bgCards);
+    width: 80%;
+    height: 80%;
+    font-size: 1rem;
+    cursor: pointer;
+    padding: 130px;
+}
+header{
+    background-color: var(--bgHeader);
+    display: flex;
+    justify-content: space-around;
+}
+menu{
+    height: 6vh;
+    display: flex;
+    list-style: none;
+    align-items: center;
+    justify-content: space-around;
+    width: 70%;
+}
+menu li{
+    background-color: var(--bgBtn);
+    color: var(--textBtn);
+    border-bottom: solid 1px black;
+    border-radius: 50px;
+    width: 15%;
+    text-align: center;
+    height: 4vh;
+    line-height: 4vh;
+    cursor: pointer;
+}
+main{
+    height: 88vh;
+    display: grid;
+    grid-template-columns: 25% 25% 25% 25%;
+    align-items: center;
+}
+footer{
+    height: 6vh;
+    background-color: var(--bgFooter);
+    color: var(--textFooter);
+    text-align: center;
+    padding-top: 15px;
+}
+.darkmode{
+    --bgBody: url("https://www.petz.com.br/blog/wp-content/uploads/2020/04/gato-branco-1.jpg");
+    --text: white;
+    --bgHeader: #4b2a2a;
+    --bgBtn: rgb(216, 195, 236);
+    --textBtn: rgb(66, 49, 6);
+    --bgFooter: rgb(114, 114, 83);
+    --textFooter: rgb(162, 162, 209);
+    --bgCards: rgb(119, 245, 228);
+}
+#modal1 {
+    border: none;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    background-color: var(--bgHeader); 
+    color: var(--text);
+    position: relative; 
+    max-width: 90%;
+    justify-items: center;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+}
+#modal1::backdrop {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+#form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#form label {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+#form button[type="submit"] {
+    background-color: var(--bgBtn);
+    color: var(--textBtn);
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: transparent;
+    color: var(--text);
+    border: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+    font-weight: 900;
+}
